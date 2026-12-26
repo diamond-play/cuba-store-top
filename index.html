@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07111f">
+  <title>Cuba Store TOP | Recargas de juegos</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><circle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%2307111f%22 stroke=%22%2329c7db%22 stroke-width=%224%22/><text x=%2232%22 y=%2244%22 text-anchor=%22middle%22 font-size=%2238%22 fill=%22%2329c7db%22 font-family=%22Arial%22>C</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav">
+    <a class="brand" href="#inicio" aria-label="Cuba Store TOP">
+      <span class="brand-mark">C</span>
+      <span>CUBA <b>STORE TOP</b></span>
+    </a>
+    <nav class="nav-links" aria-label="Principal">
+      <a class="active" href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#como-funciona">Cómo funciona</a>
+    </nav>
+    <button class="icon-button" id="theme-button" aria-label="Cambiar tema">☾</button>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <span class="eyebrow"><i></i> Recargas disponibles</span>
+        <h1>Recarga más.<br><span>Juega sin límites.</span></h1>
+        <p>Diamantes y pases para tus juegos favoritos. Compra fácil, entrega rápida y soporte cercano.</p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#productos">Ver recargas <span>→</span></a>
+          <a class="text-button" href="#como-funciona">Cómo funciona</a>
+        </div>
+        <div class="stats">
+          <div><strong id="orders-count">0</strong><span>Pedidos</span></div>
+          <div><strong>24/7</strong><span>Atención</span></div>
+          <div><strong>3</strong><span>Métodos de pago</span></div>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Destacado Free Fire">
+        <div class="card-glow"></div>
+        <div class="game-logo">FREE <b>FIRE</b></div>
+        <div class="diamond-art">
+          <span class="diamond d1"></span>
+          <span class="diamond d2"></span>
+          <span class="diamond d3"></span>
+          <span class="diamond d4"></span>
+        </div>
+        <div class="hero-card-footer">
+          <div>
+            <small>Desde</small>
+            <strong>$0.78</strong>
+          </div>
+          <button class="round-button" data-open-game aria-label="Comprar">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="trust-strip" aria-label="Beneficios">
+      <div><span class="trust-icon">⚡</span><p><strong>Entrega rápida</strong><small>En pocos minutos</small></p></div>
+      <div><span class="trust-icon">◈</span><p><strong>Pago seguro</strong><small>Transacciones protegidas</small></p></div>
+      <div><span class="trust-icon">24</span><p><strong>Disponible 24/7</strong><small>Siempre conectados</small></p></div>
+    </section>
+
+    <section class="products" id="productos">
+      <div class="section-heading">
+        <div>
+          <span class="section-kicker">CATÁLOGO</span>
+          <h2>Recargas disponibles</h2>
+        </div>
+        <div class="filter-tabs" role="tablist">
+          <button class="filter active" data-filter="all">Todos</button>
+          <button class="filter" data-filter="diamonds">Diamantes</button>
+          <button class="filter" data-filter="passes">Pases</button>
+        </div>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card" data-category="diamonds" data-open-game>
+          <div class="product-top">
+            <span class="product-badge">MÁS POPULAR</span>
+            <span class="gem-icon">◆</span>
+          </div>
+          <h3>110 Diamantes</h3>
+          <p>Entrega inmediata</p>
+          <div class="product-bottom"><strong>$0.78</strong><button>Comprar</button></div>
+        </article>
+        <article class="product-card" data-category="diamonds" data-open-game>
+          <div class="product-top">
+            <span class="product-badge">MEJOR VALOR</span>
+            <span class="gem-icon">◆◆</span>
+          </div>
+          <h3>341 Diamantes</h3>
+          <p>Entrega inmediata</p>
+          <div class="product-bottom"><strong>$2.46</strong><button>Comprar</button></div>
+        </article>
+        <article class="product-card" data-category="diamonds" data-open-game>
+          <div class="product-top"><span class="gem-icon">◆◆◆</span></div>
+          <h3>572 Diamantes</h3>
+          <p>Entrega inmediata</p>
+          <div class="product-bottom"><strong>$3.98</strong><button>Comprar</button></div>
+        </article>
+        <article class="product-card" data-category="diamonds" data-open-game>
+          <div class="product-top"><span class="gem-icon">◆◆◆</span></div>
+          <h3>1,166 Diamantes</h3>
+          <p>Entrega inmediata</p>
+          <div class="product-bottom"><strong>$7.66</strong><button>Comprar</button></div>
+        </article>
+        <article class="product-card" data-category="passes" data-open-game>
+          <div class="product-top">
+            <span class="product-badge">7 DÍAS</span>
+            <span class="pass-icon">◉</span>
+          </div>
+          <h3>Mem. Semanal</h3>
+          <p>Renueva tu pase</p>
+          <div class="product-bottom"><strong>$1.86</strong><button>Comprar</button></div>
+        </article>
+        <article class="product-card" data-category="passes" data-open-game>
+          <div class="product-top"><span class="pass-icon">◎</span></div>
+          <h3>Pase Booyah</h3>
+          <p>Acceso exclusivo</p>
+          <div class="product-bottom"><strong>$2.75</strong><button>Comprar</button></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="steps" id="como-funciona">
+      <div class="section-heading">
+        <div><span class="section-kicker">SENCILLO</span><h2>Recarga en 3 pasos</h2></div>
+      </div>
+      <div class="steps-grid">
+        <div class="step"><span>01</span><div class="step-icon">◆</div><h3>Elige la recarga</h3><p>Selecciona el paquete que necesitas.</p></div>
+        <div class="step"><span>02</span><div class="step-icon">⌁</div><h3>Indica tu ID</h3><p>Escribe el ID de tu cuenta de juego.</p></div>
+        <div class="step"><span>03</span><div class="step-icon">✓</div><h3>Confirma el pago</h3><p>Selecciona tu método preferido.</p></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#inicio"><span class="brand-mark">C</span><span>CUBA <b>STORE TOP</b></span></a>
+    <p>Recargas digitales rápidas y seguras.</p>
+    <small>© 2026 Cuba Store TOP</small>
+  </footer>
+
+  <dialog id="order-dialog">
+    <form method="dialog" id="order-form">
+      <button class="dialog-close" value="cancel" aria-label="Cerrar">×</button>
+      <span class="section-kicker">NUEVO PEDIDO</span>
+      <h2>Completa tu recarga</h2>
+      <label>ID del juego
+        <input id="game-id" type="text" inputmode="numeric" placeholder="Ej: 123456789" required>
+      </label>
+      <label>Paquete
+        <select id="package-select">
+          <option>110 Diamantes — $0.78</option>
+          <option>341 Diamantes — $2.46</option>
+          <option>572 Diamantes — $3.98</option>
+          <option>1,166 Diamantes — $7.66</option>
+          <option>Mem. Semanal — $1.86</option>
+          <option>Pase Booyah — $2.75</option>
+        </select>
+      </label>
+      <label>Método de pago
+        <select id="payment-select">
+          <option>Saldo móvil</option>
+          <option>USDT</option>
+          <option>Créditos</option>
+        </select>
+      </label>
+      <button class="primary-button submit-button" value="submit">Confirmar pedido</button>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
